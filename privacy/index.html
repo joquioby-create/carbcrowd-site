@@ -38,7 +38,7 @@
 <tr>
 <td>Restaurant names and towns you type</td>
 <td>When you add a local place</td>
-<td>Sent to Google Maps by our server to find the place. Google sees the lookup, not who asked</td>
+<td>Checked against CarbCrowd's list of places, then, if needed, sent by our server to OpenStreetMap's search to find the place. OpenStreetMap sees the lookup, not who asked. A place it doesn't have can be saved by name and town only</td>
 </tr>
 <tr>
 <td>Restaurant requests and votes on them</td>
@@ -75,7 +75,7 @@
 <p>We don't sell or rent any data. These services help run CarbCrowd and only process what they need:</p>
 <ul>
 <li><strong>Supabase</strong> stores reports, votes and feedback (servers in the United States). Its network may briefly log IP addresses for security; we don't store them with anything you share.</li>
-<li><strong>Google Maps</strong> finds the places you type in, from our server.</li>
+<li><strong>OpenStreetMap</strong> (its public search service, run by the OpenStreetMap Foundation) finds the places you type in, from our server. Place names and addresses come from OpenStreetMap, © OpenStreetMap contributors, under the Open Database License.</li>
 <li><strong>Our ad network</strong> shows the banner ad, as described above.</li>
 <li><strong>Apple and Google</strong> handle purchases.</li>
 <li><strong>GitHub Pages</strong> hosts this website and, like any web host, briefly logs visitors' IP addresses for security.</li>
