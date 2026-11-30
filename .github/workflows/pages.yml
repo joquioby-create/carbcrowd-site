@@ -1,0 +1,27 @@
+# Builds carbcrowd.com: the hand-written pages in this repo plus /carbs/ (one page per chain and dish),
+# generated from CarbCrowd's public menus. Runs on every push, daily after menu updates, and on demand.
+name: Build and publish site
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '41 12 * * *' }]
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: false }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Build restaurant carb pages
+        run: python3 gen/build_carbs.py
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: . }
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
