@@ -54,6 +54,7 @@ CSS = """.bc{font-size:13px;color:var(--muted);margin:0 0 12px}.bc a{color:var(-
 .big{font-size:44px;font-weight:800;color:var(--brand);line-height:1.1;margin:8px 0 2px}.big small{font-size:18px;color:var(--muted);font-weight:600}
 .meta{color:var(--muted);font-size:14px}.al{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
 .pill{border-radius:999px;padding:3px 10px;font-size:13px;font-weight:600;background:#fee2e2;color:#991b1b}.pill.may{background:#fef3c7;color:#92400e}
+.warn{background:#fef3c7;color:#78350f;border-radius:10px;padding:10px 12px;font-size:14px}
 .app{margin-top:36px;background:#ccfbf1;border-radius:14px;padding:14px 16px;font-size:15px}.app b{display:block}
 .grid{columns:2 220px;column-gap:24px}.grid a{display:block;padding:3px 0;font-weight:600}
 td.n,th.n{text-align:right;white-space:nowrap}
@@ -108,12 +109,24 @@ def build(menus):
         for x in items:
             sz = x['sz']; d0 = x.get('d') or 0; z0 = sz[d0] if d0 < len(sz) else sz[0]
             rows = ''.join(f'<tr><td>{e(z[0] or "Regular")}</td><td class="n"><b>{num(z[1])} g</b></td><td class="n">{num(z[2])} g</td><td class="n">{num(z[3])} g</td><td class="n">{num(z[4])} g</td><td class="n">{num(z[5])}</td></tr>' for z in sz)
+            nx = x.get('nx') or []
+            more = ''
+            if any(v is not None for r in nx for v in (r or [])):
+                F = [('Sodium', 0, ' mg'), ('Sugars', 1, ' g'), ('Added sugars', 2, ' g'), ('Saturated fat', 3, ' g'), ('Cholesterol', 4, ' mg')]
+                F = [f for f in F if any((r or [None] * 5)[f[1]] is not None for r in nx)]
+                cell = lambda r, i, u: '–' if not r or r[i] is None else f'{num(r[i])}{u}'
+                heads = ''.join(f'<th class="n">{e(z[0] or "Regular")}</th>' for z in sz) if len(sz) > 1 else '<th class="n">Amount</th>'
+                more = ('<h2>More nutrition</h2><table><tr><th></th>' + heads + '</tr>'
+                        + ''.join(f'<tr><td>{k}</td>' + ''.join(f'<td class="n">{cell(nx[j] if j < len(nx) else None, i, u)}</td>' for j in range(len(sz))) + '</tr>' for k, i, u in F)
+                        + '</table>')
+            net = '' if z0[2] is None else f'<p class="meta">Net carbs (carbs minus fiber): {num(round(z0[1] - z0[2], 1))} g. Many diabetes care teams count total carbs.</p>'
             src = source_url(C, x)
             parts = ', '.join(e(p) for p in (x.get('parts') or []))
             body = (f'<h1>Carbs in {e(company)} {e(x["n"])}</h1>'
                     f'<p class="big">{num(z0[1])} g <small>carbs{" · " + e(z0[0]) if z0[0] else ""}</small></p>'
                     f'<p class="meta">{e(x.get("cat") or "")}{" · Limited time" if x.get("seas") else ""}</p>'
-                    f'<h2>Nutrition{" by size" if len(sz) > 1 else ""}</h2><table><tr><th>Size</th><th class="n">Carbs</th><th class="n">Fiber</th><th class="n">Fat</th><th class="n">Protein</th><th class="n">Cal</th></tr>{rows}</table>'
+                    + (f'<p class="warn">⚠️ {e(x["note"])}</p>' if x.get('note') else '')
+                    f'<h2>Nutrition{" by size" if len(sz) > 1 else ""}</h2><table><tr><th>Size</th><th class="n">Carbs</th><th class="n">Fiber</th><th class="n">Fat</th><th class="n">Protein</th><th class="n">Cal</th></tr>{rows}</table>' + net + more
                     + (f'<p class="meta">Includes: {parts}. In the app you can remove parts and the carbs update.</p>' if parts else '')
                     + f'<h2>Allergens</h2>{allergens_html(C, x)}'
                     f'<h2>Where this comes from</h2><p>{e(poss(company))} published nutrition information, checked {checked}. CarbCrowd checks every chain weekly and notes when a number changes.'
@@ -121,7 +134,7 @@ def build(menus):
                     f'<p><a href="/carbs/{cid}/">All {e(company)} items</a></p>')
             dd = d / x['id']; dd.mkdir(exist_ok=True)
             (dd / 'index.html').write_text(layout(f'Carbs in {company} {x["n"]}: {num(z0[1])} g · CarbCrowd',
-                f'{company} {x["n"]} has {num(z0[1])} g of carbs{" (" + z0[0] + ")" if z0[0] else ""}. Full nutrition by size and allergens.',
+                f'{company} {x["n"]} has {num(z0[1])} g of carbs{" (" + z0[0] + ")" if z0[0] else ""}' + (f' and {num(nx[d0][0])} mg of sodium' if nx and d0 < len(nx) and nx[d0] and nx[d0][0] is not None else '') + '. Full nutrition by size and allergens.',
                 f'/carbs/{cid}/{x["id"]}/', body, [(f'/carbs/{cid}/', company), (f'/carbs/{cid}/{x["id"]}/', x['n'])]))
             urls.append(f'/carbs/{cid}/{x["id"]}/')
     total = sum(n for _, _, n in chains)
