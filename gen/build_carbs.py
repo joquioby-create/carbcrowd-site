@@ -83,7 +83,10 @@ def build(menus):
     if out.exists(): shutil.rmtree(out)
     out.mkdir(); (out / 'carbs.css').write_text(CSS)
     urls, chains = [], []
-    for cid, C in sorted(menus.items(), key=lambda kv: (kv[1].get('company') or kv[0]).lower().lstrip('the ')):
+    def sort_key(kv):
+        n = (kv[1].get('company') or kv[1].get('rest') or kv[0]).lower()
+        return n[4:] if n.startswith('the ') else n
+    for cid, C in sorted(menus.items(), key=sort_key):
         company = C.get('company') or C.get('rest') or cid
         items = [x for x in C['items'] if x.get('n') and x.get('sz') and not x.get('gone')]
         if not items: continue
