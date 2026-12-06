@@ -126,7 +126,7 @@ def build(menus):
                     f'<p class="big">{num(z0[1])} g <small>carbs{" · " + e(z0[0]) if z0[0] else ""}</small></p>'
                     f'<p class="meta">{e(x.get("cat") or "")}{" · Limited time" if x.get("seas") else ""}</p>'
                     + (f'<p class="warn">⚠️ {e(x["note"])}</p>' if x.get('note') else '')
-                    f'<h2>Nutrition{" by size" if len(sz) > 1 else ""}</h2><table><tr><th>Size</th><th class="n">Carbs</th><th class="n">Fiber</th><th class="n">Fat</th><th class="n">Protein</th><th class="n">Cal</th></tr>{rows}</table>' + net + more
+                    + f'<h2>Nutrition{" by size" if len(sz) > 1 else ""}</h2><table><tr><th>Size</th><th class="n">Carbs</th><th class="n">Fiber</th><th class="n">Fat</th><th class="n">Protein</th><th class="n">Cal</th></tr>{rows}</table>' + net + more
                     + (f'<p class="meta">Includes: {parts}. In the app you can remove parts and the carbs update.</p>' if parts else '')
                     + f'<h2>Allergens</h2>{allergens_html(C, x)}'
                     f'<h2>Where this comes from</h2><p>{e(poss(company))} published nutrition information, checked {checked}. CarbCrowd checks every chain weekly and notes when a number changes.'
