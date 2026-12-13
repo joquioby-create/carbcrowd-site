@@ -522,7 +522,7 @@ def build(rows):
     gi = SITE / '.gitignore'
     txt = gi.read_text() if gi.exists() else ''
     txt = re.sub(r'\n?# generated pages \(gen/build_site.py\) start.*# generated pages end\n?', '\n', txt, flags=re.S).rstrip('\n') + '\n'
-    gi.write_text(txt + '# generated pages (gen/build_site.py) start\n' + ''.join(f'/{t}/\n' for t in tops) + 'ads.txt\n# generated pages end\n')
+    gi.write_text(txt)   # generated pages are committed, so the site works whichever way Pages deploys
     print(f'{len(chains)} chains, {total} item pages, {len(rounds)} guides, {len(redirects)} redirects, {len(log)} logged changes')
     if len(chains) < 40 or total < 5000: raise SystemExit('too few chains or items; refusing to publish a partial site')
     # state is saved only after a successful build

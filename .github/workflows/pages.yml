@@ -29,9 +29,9 @@ jobs:
       - name: Save the change log and last-published state
         if: steps.check.outputs.go == 'yes'
         run: |
-          git add gen/state/changes.json gen/state/last.json gen/state/versions.json
+          git add -A
           if ! git diff --cached --quiet; then
-            git -c user.name='carbcrowd-bot' -c user.email='bot@carbcrowd.com' commit -qm "Site state after menu update [skip ci]"
+            git -c user.name='carbcrowd-bot' -c user.email='bot@carbcrowd.com' commit -qm "Regenerate carb pages after menu update [skip ci]"
             git pull -q --rebase origin main && git push -q origin HEAD:main
           fi
       - uses: actions/upload-pages-artifact@v3
