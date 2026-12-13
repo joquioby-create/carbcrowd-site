@@ -1,25 +1,45 @@
-# Builds carbcrowd.com: the hand-written pages in this repo plus /carbs/ (one page per chain and dish),
-# generated from CarbCrowd's public menus. Runs on every push, daily after menu updates, and on demand.
+# Builds carbcrowd.com: the hand-written pages in this repo plus the restaurant carb pages generated from
+# CarbCrowd's published menus (gen/build_site.py). Checks hourly whether any menu was published (approved
+# weekly sync) and rebuilds only then; also builds on every push and on demand.
 name: Build and publish site
 on:
   push: { branches: [main] }
-  schedule: [{ cron: '41 12 * * *' }]
+  schedule: [{ cron: '17 * * * *' }]
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs: { built: '${{ steps.check.outputs.go }}' }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
+      - id: check
+        name: Anything new to publish?
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            r=$(python3 gen/build_site.py --check); echo "menus: $r"
+            [ "$r" = "changed" ] && echo "go=yes" >> "$GITHUB_OUTPUT" || echo "go=no" >> "$GITHUB_OUTPUT"
+          else echo "go=yes" >> "$GITHUB_OUTPUT"; fi
       - name: Build restaurant carb pages
-        run: python3 gen/build_carbs.py
+        if: steps.check.outputs.go == 'yes'
+        run: python3 gen/build_site.py
+      - name: Save the change log and last-published state
+        if: steps.check.outputs.go == 'yes'
+        run: |
+          git add gen/state/changes.json gen/state/last.json gen/state/versions.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='carbcrowd-bot' -c user.email='bot@carbcrowd.com' commit -qm "Site state after menu update [skip ci]"
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+          fi
       - uses: actions/upload-pages-artifact@v3
+        if: steps.check.outputs.go == 'yes'
         with: { path: . }
   deploy:
     needs: build
+    if: needs.build.outputs.built == 'yes'
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
     steps:

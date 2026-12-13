@@ -1,0 +1,2465 @@
+[
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Tiramisu Shakin' Espresso",
+"u": "/dunkin/tiramisu-shakin-espresso/",
+"after": [
+34,
+51,
+68
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Toasted White Chocolate Signature Latte",
+"u": "/dunkin/toasted-white-chocolate-signature-latte/",
+"after": [
+41,
+58,
+76
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Blackberry Tangerine Dunkin' Zero",
+"u": "/dunkin/blackberry-tangerine-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Blushpop Dunkin' Zero",
+"u": "/dunkin/blushpop-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Butter Pecan Swirl Coffee Chiller with Cream",
+"u": "/dunkin/butter-pecan-swirl-coffee-chiller-with-cream/",
+"after": [
+73,
+109,
+145
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Butter Pecan Swirl Coffee Chiller with Skim Milk",
+"u": "/dunkin/butter-pecan-swirl-coffee-chiller-with-skim-milk/",
+"after": [
+75,
+112,
+149
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Butter Pecan Swirl Coffee Chiller with Whole Milk",
+"u": "/dunkin/butter-pecan-swirl-coffee-chiller-with-whole-milk/",
+"after": [
+75,
+112,
+149
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Maple Brown Sugar Breakfast Sandwich",
+"u": "/dunkin/maple-brown-sugar-breakfast-sandwich/",
+"after": [
+38
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Candy Kiss Dunkin' Zero",
+"u": "/dunkin/candy-kiss-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Caramel Creme Coffee Chiller",
+"u": "/dunkin/caramel-creme-coffee-chiller/",
+"after": [
+80,
+117,
+155
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Clobbered Cloud Latte",
+"u": "/dunkin/clobbered-cloud-latte/",
+"after": [
+49,
+66,
+91
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Coffee Chiller",
+"u": "/dunkin/coffee-chiller/",
+"after": [
+48,
+71,
+95
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Hot Espresso",
+"u": "/dunkin/hot-espresso/",
+"after": [
+1
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Iced Captain'ccino",
+"u": "/dunkin/iced-captainccino/",
+"after": [
+47,
+70,
+93
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Iced Cookie Butter Oat Chai Latte",
+"u": "/dunkin/iced-cookie-butter-oat-chai-latte/",
+"after": [
+53,
+80,
+107
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Juicy Peach Dunkin' Zero",
+"u": "/dunkin/juicy-peach-dunkin-zero/",
+"after": [
+6,
+8,
+11
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Mango Pineapple Daydream Refresher",
+"u": "/dunkin/mango-pineapple-daydream-refresher/",
+"after": [
+42,
+58,
+81
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Raspberry White Chocolate Matcha",
+"u": "/dunkin/raspberry-white-chocolate-matcha/",
+"after": [
+48,
+72,
+96
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Triple Mocha Coffee Chiller",
+"u": "/dunkin/triple-mocha-coffee-chiller/",
+"after": [
+80,
+116,
+153
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Tropical Mango Dunkin' Zero",
+"u": "/dunkin/tropical-mango-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Wakandan Daydream Refresher",
+"u": "/dunkin/wakandan-daydream-refresher/",
+"after": [
+61,
+81,
+110
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Pumpkin Patch Cloud Latte",
+"u": "/dunkin/pumpkin-patch-cloud-latte/",
+"after": [
+46,
+63,
+88
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Coffee Chiller with Almondmilk",
+"u": "/dunkin/coffee-chiller-with-almondmilk/",
+"after": [
+50,
+74,
+99
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Coffee Chiller with Cream",
+"u": "/dunkin/coffee-chiller-with-cream/",
+"after": [
+57,
+71,
+95
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Coffee Chiller with Skim Milk",
+"u": "/dunkin/coffee-chiller-with-skim-milk/",
+"after": [
+59,
+88,
+117
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Coffee Chiller with Whole Milk",
+"u": "/dunkin/coffee-chiller-with-whole-milk/",
+"after": [
+58,
+88,
+117
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Cookie Butter Cloud Dunkalatte",
+"u": "/dunkin/cookie-butter-cloud-dunkalatte/",
+"after": [
+60,
+83,
+115
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Cookie Butter Cloud Latte",
+"u": "/dunkin/cookie-butter-cloud-latte/",
+"after": [
+42,
+56,
+77
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Cookie Butter Cold Brew",
+"u": "/dunkin/cookie-butter-cold-brew/",
+"after": [
+33,
+41,
+56
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Cookie Butter Hot Chocolate",
+"u": "/dunkin/cookie-butter-hot-chocolate/",
+"after": [
+66,
+93,
+126,
+142
+],
+"s": [
+"Small",
+"Medium",
+"Large",
+"Extra Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Cookie Butter Matcha",
+"u": "/dunkin/cookie-butter-matcha/",
+"after": [
+51,
+71,
+99
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Doom Cloud Latte",
+"u": "/dunkin/doom-cloud-latte/",
+"after": [
+46,
+64,
+89
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Doom's Orders Energy",
+"u": "/dunkin/dooms-orders-energy/",
+"after": [
+27,
+30,
+42
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Doomsday Donut",
+"u": "/dunkin/doomsday-donut/",
+"after": [
+47
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Doomsday Munchkin",
+"u": "/dunkin/doomsday-munchkin/",
+"after": [
+16
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Espresso with Sugar",
+"u": "/dunkin/espresso-with-sugar/",
+"after": [
+15
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "French Vanilla Swirl Coffee Chiller with Cream",
+"u": "/dunkin/french-vanilla-swirl-coffee-chiller-with-cream/",
+"after": [
+82,
+123,
+163
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "French Vanilla Swirl Coffee Chiller with Skim Milk",
+"u": "/dunkin/french-vanilla-swirl-coffee-chiller-with-skim-milk/",
+"after": [
+84,
+126,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "French Vanilla Swirl Coffee Chiller with Whole Milk",
+"u": "/dunkin/french-vanilla-swirl-coffee-chiller-with-whole-milk/",
+"after": [
+84,
+125,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Glamberry Dunkin' Zero",
+"u": "/dunkin/glamberry-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Glazed Blueberry Munchkins",
+"u": "/dunkin/glazed-blueberry-munchkins/",
+"after": [
+9
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Green Apple Dunkin' Zero",
+"u": "/dunkin/green-apple-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Spiced Cookie Iced Coffee",
+"u": "/dunkin/spiced-cookie-iced-coffee/",
+"after": [
+20,
+30,
+40
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Strawberry Daydream Refresher",
+"u": "/dunkin/strawberry-daydream-refresher/",
+"after": [
+40,
+55,
+77
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Sunzest Dunkin' Zero",
+"u": "/dunkin/sunzest-dunkin-zero/",
+"after": [
+6,
+9,
+11
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Toasted White Chocolate Cloud Latte",
+"u": "/dunkin/toasted-white-chocolate-cloud-latte/",
+"after": [
+45,
+62,
+87
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Berry Sangria Refresher",
+"u": "/dunkin/berry-sangria-refresher/",
+"after": [
+20,
+30,
+40
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Berry Sangria Black Tea Refresher",
+"u": "/dunkin/berry-sangria-black-tea-refresher/",
+"after": [
+21,
+31,
+41
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Berry Daydream Refresher",
+"u": "/dunkin/berry-daydream-refresher/",
+"after": [
+50,
+69,
+96
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Berry Clementine Refresher",
+"u": "/dunkin/berry-clementine-refresher/",
+"after": [
+28,
+43,
+57
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Avenging Munchkin",
+"u": "/dunkin/avenging-munchkin/",
+"after": [
+15
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Avenging Donut",
+"u": "/dunkin/avenging-donut/",
+"after": [
+48
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Almond White Chocolate Shakin' Espresso",
+"u": "/dunkin/almond-white-chocolate-shakin-espresso/",
+"after": [
+34,
+51,
+67
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Maple Brown Sugar Snackin' Bacon",
+"u": "/dunkin/maple-brown-sugar-snackin-bacon/",
+"after": [
+10
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Maple Brown Sugar Wake-Up Wrap",
+"u": "/dunkin/maple-brown-sugar-wake-up-wrap/",
+"after": [
+17
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Marshmallow Cloud Dunkalatte",
+"u": "/dunkin/marshmallow-cloud-dunkalatte/",
+"after": [
+51,
+66,
+91
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Matcha Lemonade",
+"u": "/dunkin/matcha-lemonade/",
+"after": [
+43,
+65,
+83
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Midnight Apple Dunkin' Zero",
+"u": "/dunkin/midnight-apple-dunkin-zero/",
+"after": [
+6,
+9,
+12
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Mocha Swirl Coffee Chiller with Cream",
+"u": "/dunkin/mocha-swirl-coffee-chiller-with-cream/",
+"after": [
+81,
+122,
+163
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Mocha Swirl Coffee Chiller with Skim Milk",
+"u": "/dunkin/mocha-swirl-coffee-chiller-with-skim-milk/",
+"after": [
+83,
+125,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Mocha Swirl Coffee Chiller with Whole Milk",
+"u": "/dunkin/mocha-swirl-coffee-chiller-with-whole-milk/",
+"after": [
+83,
+125,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Nutty Pumpkin Hot Coffee",
+"u": "/dunkin/nutty-pumpkin-hot-coffee/",
+"after": [
+26,
+39,
+52
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Nutty Pumpkin Iced Coffee",
+"u": "/dunkin/nutty-pumpkin-iced-coffee/",
+"after": [
+26,
+39,
+52
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Optic Blast Lemonade",
+"u": "/dunkin/optic-blast-lemonade/",
+"after": [
+44,
+65,
+87
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Orchard Twist Dunkin' Zero",
+"u": "/dunkin/orchard-twist-dunkin-zero/",
+"after": [
+6,
+9,
+11
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Pumpkin Cloud Dunkalatte",
+"u": "/dunkin/pumpkin-cloud-dunkalatte/",
+"after": [
+66,
+94,
+129
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Pumpkin Spice Iced Signature Latte",
+"u": "/dunkin/pumpkin-spice-iced-signature-latte/",
+"after": [
+42,
+59,
+77
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Pumpkin Spice Hot Signature Latte",
+"u": "/dunkin/pumpkin-spice-hot-signature-latte/",
+"after": [
+42,
+59,
+77
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "added",
+"n": "Sangria Daydream Refresher",
+"u": "/dunkin/sangria-daydream-refresher/",
+"after": [
+41,
+57,
+79
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Mango Pineapple Dream Refresher",
+"before": [
+42,
+58,
+81
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Espresso with Sugar, Single Shot",
+"before": [
+15
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "French Vanilla Swirl Frozen Coffee with Cream",
+"before": [
+82,
+123,
+163
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "French Vanilla Swirl Frozen Coffee with Skim Milk",
+"before": [
+84,
+126,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "French Vanilla Swirl Frozen Coffee with Whole Milk",
+"before": [
+84,
+125,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Butter Pecan Frozen Coffee",
+"before": [
+92,
+133,
+174
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Butter Pecan Swirl Frozen Coffee with Cream",
+"before": [
+88,
+131,
+175
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "White Frosted with Patriot Sprinkles Donut",
+"before": [
+38
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "White Chocolate Iced Matcha Latte",
+"before": [
+47,
+70,
+93
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Butter Pecan Swirl Frozen Coffee with Skim Milk",
+"before": [
+90,
+134,
+179
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Butter Pecan Swirl Frozen Coffee with Whole Milk",
+"before": [
+89,
+134,
+179
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Buttermilk Donut",
+"before": [
+41
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Butternut Munchkins",
+"before": [
+12
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Caramel Creme Frozen Coffee",
+"before": [
+97,
+138,
+180
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Caramel Oat Shakin' Espresso",
+"before": [
+35,
+52,
+69
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Caramel Swirl Frozen Coffee with Cream",
+"before": [
+82,
+123,
+164
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Caramel Swirl Frozen Coffee with Skim Milk",
+"before": [
+84,
+126,
+168
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Caramel Swirl Frozen Coffee with Whole Milk",
+"before": [
+84,
+126,
+168
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Cherry Berry Twist Dunkin' Energy",
+"before": [
+20,
+29,
+39
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Chicken & Roasted Pepper Dunkin' Wrap",
+"before": [
+33
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Chipotle Hash Brown Wake-Up Wrap",
+"before": [
+22
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Chocolate Frosted with Patriot Sprinkles Donut",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Cookie Dough Frozen Coffee",
+"before": [
+84,
+121,
+158
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Bulls Donut",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Blueberry Strawberry Sparkling Dunkin' Refresher",
+"before": [
+20,
+30,
+40
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Blueberry Iced Dunkalatte",
+"before": [
+30,
+46,
+61
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Blueberry Cream Cold Brew",
+"before": [
+1,
+2,
+2
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Blueberry Breeze Sparkling Dunkin' Refresher",
+"before": [
+21,
+32,
+42
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Blueberry Breeze Dunkin' Refresher",
+"before": [
+21,
+32,
+42
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Blueberry Breeze Dunkin' Lemonade Refresher",
+"before": [
+40,
+60,
+80
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Berry Burst Dunkin' Energy",
+"before": [
+20,
+30,
+40
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Bacon, Egg and Cheese on a Bagel with Chipotle Aioil",
+"before": [
+69
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Arctic Cherry Dunkin' Energy",
+"before": [
+19,
+29,
+39
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "#ALLCAPS Donut",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Vanilla Blueberry Iced Latte",
+"before": [
+35,
+53,
+71
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Tropical Guava Sparkling Dunkin' Refresher",
+"before": [
+20,
+31,
+41
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Tropical Guava Dunkin' Refresher",
+"before": [
+20,
+31,
+41
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Tropical Guava Dunkin' Lemonade Refresher",
+"before": [
+39,
+59,
+79
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Tropical Guava Dream Refresher",
+"before": [
+42,
+57,
+80
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Triple Mocha Frozen Coffee",
+"before": [
+96,
+137,
+178
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Tornado Twist Dunkin' Energy",
+"before": [
+20,
+29,
+39
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Toasted Almond Mocha Cold Brew with Sweet Cold Foam",
+"before": [
+38,
+51,
+69
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "TN Titans Donut",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Sweet Black Pepper Snacking Bacon",
+"before": [
+10
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Sweet Black Pepper Bacon Wake-Up Wrap",
+"before": [
+18
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Sweet Black Pepper Bacon Breakfast Sandwich",
+"before": [
+39
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Strawberry Frosted with Patriot Sprinkles Donut",
+"before": [
+38
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Strawberry Dream Refresher",
+"before": [
+40,
+55,
+77
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Star Spangled Specialty Donut",
+"before": [
+44
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Single Shot",
+"before": [
+1
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Raspberry Watermelon Dunkin' Refresher",
+"before": [
+21,
+32,
+42
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Raspberry Watermelon Dunkin' Lemonade Refresher",
+"before": [
+40,
+60,
+80
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Raspberry Cold Brew with Sweet Cold Foam",
+"before": [
+14,
+15,
+22
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Pistachio Shakin' Espresso",
+"before": [
+30,
+45,
+61
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Pistachio Iced Signature Latte",
+"before": [
+44,
+61,
+78
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Pistachio Iced Coffee",
+"before": [
+25,
+38,
+51
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Pistachio Hot Coffee",
+"before": [
+25,
+38,
+51,
+64
+],
+"s": [
+"Small",
+"Medium",
+"Large",
+"Extra Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Pistachio Cold Brew with Sweet Cold Foam",
+"before": [
+36,
+48,
+67
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Pecan Vanilla Iced Latte",
+"before": [
+35,
+52,
+70
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Peach Sunshine Dunkin' Energy",
+"before": [
+19,
+28,
+38
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Peach Cherry Twist Dunkin' Energy",
+"before": [
+19,
+29,
+39
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Mocha Swirl Frozen Coffee with Whole Milk",
+"before": [
+83,
+125,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Mocha Swirl Frozen Coffee with Skim Milk",
+"before": [
+83,
+125,
+167
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Mocha Swirl Frozen Coffee with Cream",
+"before": [
+81,
+122,
+163
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Mocha Raspberry Iced Latte",
+"before": [
+36,
+54,
+72
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Mint Chocolate Chip Frozen Coffee",
+"before": [
+91,
+132,
+173
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Kosher Sweet Black Pepper Bacon Wake-Up Wrap",
+"before": [
+19
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Kosher Sweet Black Pepper Bacon Breakfast Sandwich",
+"before": [
+49
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Jaguars Hall of Fame Donut",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Iced Strawberry Lemon Loaf",
+"before": [
+58
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Hot Coffee with Cream and Sugar, Extra Medium",
+"before": [
+27
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Guava Strawberry Black Tea Dunkin' Refresher",
+"before": [
+20,
+31,
+41
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Golden Hour Dunkin' Lemonade Refresher",
+"before": [
+39,
+59,
+78
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Go Hornets Donut",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Glazed Blueberry Munchins",
+"before": [
+9
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Frozen Matcha Latte with Skim Milk",
+"before": [
+55,
+83,
+111
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Frozen Coffee with Whole Milk",
+"before": [
+58,
+88,
+117
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Frozen Coffee with Skim Milk",
+"before": [
+59,
+88,
+117
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Frozen Coffee with Cream",
+"before": [
+57,
+85,
+113
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "removed",
+"n": "Frozen Coffee with Almondmilk",
+"before": [
+59,
+88,
+118
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "added",
+"n": "Snowcap Marshmallow Mocha",
+"u": "/starbucks/snowcap-marshmallow-mocha/",
+"after": [
+40,
+62,
+76,
+92
+],
+"s": [
+"Short",
+"Tall",
+"Grande",
+"Venti"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "added",
+"n": "Iced Snowcap Marshmallow Hot Chocolate",
+"u": "/starbucks/iced-snowcap-marshmallow-hot-chocolate/",
+"after": [
+59,
+75,
+100
+],
+"s": [
+"Tall",
+"Grande",
+"Venti"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "added",
+"n": "Iced Snowcap Marshmallow Mocha",
+"u": "/starbucks/iced-snowcap-marshmallow-mocha/",
+"after": [
+59,
+74,
+99
+],
+"s": [
+"Tall",
+"Grande",
+"Venti"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "added",
+"n": "Iced Snowcap Marshmallow Matcha",
+"u": "/starbucks/iced-snowcap-marshmallow-matcha/",
+"after": [
+31,
+42,
+52
+],
+"s": [
+"Tall",
+"Grande",
+"Venti"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "added",
+"n": "Snowcap Marshmallow Matcha",
+"u": "/starbucks/snowcap-marshmallow-matcha/",
+"after": [
+25,
+40,
+51,
+60
+],
+"s": [
+"Short",
+"Tall",
+"Grande",
+"Venti"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "added",
+"n": "Snowcap Marshmallow Hot Chocolate",
+"u": "/starbucks/snowcap-marshmallow-hot-chocolate/",
+"after": [
+40,
+60,
+75,
+90
+],
+"s": [
+"Short",
+"Tall",
+"Grande",
+"Venti"
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Starbucks",
+"kind": "removed",
+"n": "Impossible Breakfast Sandwich",
+"before": [
+36
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-08",
+"chain": "Dunkin'",
+"kind": "carbs",
+"n": "French Vanilla Swirl Iced Coffee with Cream",
+"u": "/dunkin/french-vanilla-swirl-iced-coffee-with-cream/",
+"before": [
+26,
+38,
+51
+],
+"after": [
+26,
+40,
+53
+],
+"s": [
+"Small",
+"Medium",
+"Large"
+]
+}
+]
