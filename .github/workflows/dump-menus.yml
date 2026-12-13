@@ -1,0 +1,16 @@
+# Developer helper: copies the published menus (public data) to the data-dump branch for offline testing.
+name: Dump published menus
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir d && cd d
+          H="apikey: sb_publishable_Tlmxtnw0OyxfH5_7t3X99Q_BujlJf8M"
+          curl -sf -H "$H" "https://fgjxoqhltghoymlcpccz.supabase.co/rest/v1/published_menus?select=*" -o published_menus.json
+          curl -sf -H "$H" "https://fgjxoqhltghoymlcpccz.supabase.co/rest/v1/menu_versions?select=*" -o menu_versions.json || echo '[]' > menu_versions.json
+          ls -la
+          git init -q -b data-dump && git add . && git -c user.name=bot -c user.email=bot@carbcrowd.com commit -qm dump
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" data-dump
