@@ -1,0 +1,16 @@
+# Checks that the generated pages are live on carbcrowd.com (run by hand, or after a deploy).
+name: Check live site
+on:
+  workflow_dispatch: {}
+  workflow_run: { workflows: ['Build and publish site'], types: [completed] }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          sleep 60
+          fail=0
+          for u in / /carbs/ /chipotle-carbs/ /mcdonalds/big-mac/ /carbs/changes/ /carbs/compare/fries/ /carbs/mcdonalds/mcd-big-mac/; do
+            c=$(curl -s -o /dev/null -w '%{http_code}' "https://carbcrowd.com$u"); echo "$c $u"; [ "$c" = "200" ] || fail=1
+          done
+          exit $fail
