@@ -52,3 +52,4 @@ jobs:
           done
       - id: d
         uses: actions/deploy-pages@v4
+        with: { timeout: 2400000 }     # ~19,000 pages take a while to sync
