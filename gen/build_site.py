@@ -46,6 +46,8 @@ NOT_MEAL = re.compile(r'drink|beverage|coffee|espresso|tea\b|teas\b|latte|frapp|
                       r'family|bulk|gallon|bundle|cereal|fruit|snack|bread|condiments|portion|individual', re.I)
 BREAKFAST = re.compile(r'breakfast|morning|sunrise|before 11|biscuit|griddle|pancake|waffle|omelet|skillet|eggs?\b|bagel|'
                        r'croissant|wake-?up|hash', re.I)
+# Catering trays and party packs feed a group; never compare them with a single serving.
+GROUP = re.compile(r'catering|party|family|platter|tray|bulk|serves \d|for \d+\b|\(\d+ (?:pieces|count|slices|strips|links)\)', re.I)
 COMPARE = [
     ('fries', 'French fries', r'\bfries\b', r'loaded|chili|cheese|poutine|sauce|season|topping|bacon|gravy|dip|platter|kids|chicken|mozzarella|pickle|sampler|serves|basket|family|bundle|meal|combo|bucket|no fries|sandwich|wing', None),
     ('chicken-nuggets-and-tenders', 'Chicken nuggets and tenders', r'\b(nuggets?|tenders?|strips?|crispers|fingers|bites)\b',
@@ -118,7 +120,7 @@ def net(z):
 def is_meal(x, min_cal=250):
     z = dsize(x)
     if x.get('opt'): return False                      # build-your-own base: carbs depend on fillings
-    return (z[5] or 0) >= min_cal and z[1] is not None and not NOT_MEAL.search(x['cat'] + ' ' + x['name'])
+    return (z[5] or 0) >= min_cal and z[1] is not None and not NOT_MEAL.search(x['cat'] + ' ' + x['name']) and not GROUP.search(x['cat'] + ' ' + x['name'])
 
 
 # ---- page frame ----
@@ -379,7 +381,7 @@ def roundups(all_items, urls):
     for slug, title, inc, exc, need in COMPARE:
         I = re.compile(inc, re.I); X = re.compile(exc, re.I) if exc else None; N = re.compile(need, re.I) if need else None
         rows = [(co, cs, x, dsize(x)) for co, cs, x in all_items
-                if I.search(x['name']) and not (X and X.search(x['name'] + ' ' + x['cat'])) and (not N or N.search(x['name']))
+                if I.search(x['name']) and not GROUP.search(x['name'] + ' ' + x['cat']) and not (X and X.search(x['name'] + ' ' + x['cat'])) and (not N or N.search(x['name']))
                 and dsize(x)[1] is not None and (dsize(x)[5] or 0) >= 100]
         if len({r[0] for r in rows}) < 4: continue
         rows.sort(key=lambda r: (r[0].lower(), r[3][1]))
