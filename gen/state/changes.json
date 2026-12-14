@@ -2461,5 +2461,59 @@
 "Medium",
 "Large"
 ]
+},
+{
+"d": "2026-12-14",
+"chain": "Outback Steakhouse",
+"kind": "carbs",
+"n": "Kids Veg",
+"u": "/outback-steakhouse/kids-veg/",
+"before": [
+65
+],
+"after": [
+13
+],
+"s": [
+""
+]
+},
+{
+"d": "2026-12-14",
+"chain": "Papa Johns",
+"kind": "carbs",
+"n": "Coke Zero",
+"u": "/papa-johns/coke-zero/",
+"before": [
+66,
+222
+],
+"after": [
+0,
+0
+],
+"s": [
+"20 Oz",
+"2 Liter"
+]
+},
+{
+"d": "2026-12-14",
+"chain": "Papa Johns",
+"kind": "carbs",
+"n": "Diet Coke",
+"u": "/papa-johns/diet-coke/",
+"before": [
+86,
+291
+],
+"after": [
+0,
+0
+],
+"s": [
+"20 Oz",
+"2 Liter"
+]
 }
 ]
