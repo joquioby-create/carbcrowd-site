@@ -163,7 +163,9 @@ def layout(title, desc, canon, body, crumbs=(), noindex=False):
     bc = ' › '.join(f'<a href="{h}">{e(t)}</a>' for h, t in trail)
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
         {'@type': 'ListItem', 'position': i + 1, 'name': t, 'item': BASE + h} for i, (h, t) in enumerate(trail)]})
-    head_ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>'
+    # Non-personalized only (Kirby, Dec 14): contextual ads, no profiling of visitors.
+    head_ads = (f'<script>(adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1;</script>'
+                f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(ADSENSE_CLIENT)}" crossorigin="anonymous"></script>'
                 if ADSENSE_CLIENT else '')
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
