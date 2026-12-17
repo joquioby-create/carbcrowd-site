@@ -188,7 +188,7 @@ def write(path, text):
 
 def redirect(old, new):
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
-            f'<link rel="canonical" href="{BASE}{new}"><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{BASE}{new}">'
             f'<meta http-equiv="refresh" content="0; url={new}"></head><body><p>This page moved to <a href="{new}">{BASE}{new}</a>.</p></body></html>')
 
 
