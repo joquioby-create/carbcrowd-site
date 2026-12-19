@@ -90,7 +90,7 @@ def prepare(C):
     for x in rows:
         c = fix_text(x.get('cat'))
         if byo.get(c, 0) >= 3 and fix_text(x['n']).lower().startswith(c.lower() + ', '):
-            addons.append({'group': clean_name(c), 'label': clean_name(fix_text(x['n'])[len(c) + 2:]), 'sz': x['sz'], 'cat': clean_cat(c)})
+            addons.append({'group': clean_name(c), 'label': fix_text(x['n'])[len(c) + 2:].strip(), 'sz': x['sz'], 'cat': clean_cat(c)})
             folded.add(id(x))
     for x in rows:
         if id(x) in folded: continue
@@ -99,7 +99,7 @@ def prepare(C):
         m = FOLD.match(raw)
         if m:
             parent = by_name.get(clean_name(m['dish']).lower())
-            opt = {'group': group_label(m['grp']), 'label': clean_name(m['opt']), 'sz': x['sz'], 'cat': cat}
+            opt = {'group': group_label(m['grp']), 'label': fix_text(m['opt']).strip(), 'sz': x['sz'], 'cat': cat}
             if parent is not None and parent is not x:
                 parent.setdefault('_opts', []).append(opt)
             else:
@@ -109,7 +109,7 @@ def prepare(C):
         m = WITH.match(raw)
         if m and ADDON_CAT.search(cat):
             parent = by_name.get(clean_name(m['dish']).lower())
-            opt = {'group': group_label(m['grp']) if m['grp'] else 'Add-on', 'label': clean_name(m['opt']), 'sz': x['sz'], 'cat': cat}
+            opt = {'group': group_label(m['grp']) if m['grp'] else 'Add-on', 'label': fix_text(m['opt']).strip(), 'sz': x['sz'], 'cat': cat}
             if parent is not None:
                 parent.setdefault('_opts', []).append(opt); folded.add(id(x)); continue
         name = clean_name(raw)
@@ -127,7 +127,8 @@ def prepare(C):
     for x in rows:
         if id(x) in folded: continue
         it = dict(x)
-        it['name'] = clean_name(x['n'])
+        it['name'] = fix_text(x['n']).strip()   # shown exactly as the restaurant lists it (only broken characters repaired)
+        it['_slugname'] = clean_name(x['n'])     # page addresses stay as they were
         it['cat'] = clean_cat(x.get('cat'))
         it.pop('_opts', None); it['opts'] = x.pop('_opts', [])
         items.append(it)
@@ -135,7 +136,7 @@ def prepare(C):
     # unique slugs within the chain
     seen = {}
     for it in items:
-        base = slugify(it['name']); s = base
+        base = slugify(it.pop('_slugname', it['name'])); s = base
         if s in seen: s = f"{base}-{slugify(it['cat'])}"
         k = 2
         while s in seen: s = f'{base}-{k}'; k += 1
