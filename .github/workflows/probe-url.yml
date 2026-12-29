@@ -5,6 +5,7 @@ on:
     inputs:
       url: { description: 'URL', required: true }
       word: { description: 'Word to show context for', required: false, default: 'carb' }
+      scripts: { description: 'Regex to look for in the page scripts (blank = skip)', required: false, default: '' }
 permissions: { contents: read }
 jobs:
   probe:
@@ -13,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - env: { URL: '${{ github.event.inputs.url }}', WORD: '${{ github.event.inputs.word }}' }
+      - env: { URL: '${{ github.event.inputs.url }}', WORD: '${{ github.event.inputs.word }}', SCRIPTS: '${{ github.event.inputs.scripts }}' }
         run: |
           curl -sL -A "CarbCrowdBot/1.0 (+https://carbcrowd.com)" -D headers.txt "$URL" -o page.txt || true
           echo "== status/headers"; head -15 headers.txt
