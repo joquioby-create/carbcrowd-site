@@ -1,0 +1,19 @@
+name: Probe page structure
+# Dev helper: fetch one Nutritionix menu page once and print the table rows around a word, to see how sizes are laid out.
+on:
+  workflow_dispatch:
+    inputs:
+      slug: { description: 'Nutritionix slug', required: true }
+      word: { description: 'Word to look for', required: true }
+permissions: { contents: read }
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env: { SLUG: '${{ github.event.inputs.slug }}', WORD: '${{ github.event.inputs.word }}' }
+        run: |
+          curl -s -A "CarbCrowdBot/1.0 (+https://carbcrowd.com)" "https://www.nutritionix.com/$SLUG/menu/premium" -o page.html
+          wc -c page.html
+          echo "== tr classes"; grep -o '<tr class="[^"]*"' page.html | sort | uniq -c
+          echo "== around word"; grep -n -i -B3 -A12 "$WORD" page.html | sed 's/^\s*//' | cut -c1-260 | head -150
