@@ -20,3 +20,5 @@ jobs:
           echo "== json-ish urls"; grep -o 'https\?://[a-zA-Z0-9./_-]*\(api\|menu\|service\|nutrition\)[a-zA-Z0-9./_?=&-]*' page.txt | sort -u | head -30
           echo "== context"; grep -o -i ".\{0,160\}$WORD.\{0,200\}" page.txt | head -15
           echo "== head"; head -c 1500 page.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: page, path: page.txt, retention-days: 1 }
