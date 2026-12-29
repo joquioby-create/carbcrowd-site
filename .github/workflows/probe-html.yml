@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       slug: { description: 'Nutritionix slug', required: true }
+      path: { description: 'Path after the slug (default menu/premium)', required: false, default: 'menu/premium' }
       word: { description: 'Word to look for', required: true }
 permissions: { contents: read }
 jobs:
@@ -11,9 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - env: { SLUG: '${{ github.event.inputs.slug }}', WORD: '${{ github.event.inputs.word }}' }
+      - env: { SLUG: '${{ github.event.inputs.slug }}', PTH: '${{ github.event.inputs.path }}', WORD: '${{ github.event.inputs.word }}' }
         run: |
-          curl -s -A "CarbCrowdBot/1.0 (+https://carbcrowd.com)" "https://www.nutritionix.com/$SLUG/menu/premium" -o page.html
+          curl -s -A "CarbCrowdBot/1.0 (+https://carbcrowd.com)" "https://www.nutritionix.com/$SLUG/$PTH" -o page.html
           wc -c page.html
           echo "== tr classes"; grep -o '<tr class="[^"]*"' page.html | sort | uniq -c
+          echo "== selects/options"; grep -o -i '<select[^>]*>\|<option[^>]*>[^<]*' page.html | head -40
           echo "== around word"; grep -n -i -B3 -A12 "$WORD" page.html | sed 's/^\s*//' | cut -c1-260 | head -150
