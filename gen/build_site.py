@@ -424,12 +424,20 @@ def update_changes(menus, prepared):
             before = last.get(cid)
             if before is None: continue
             co = chain_name(menus[cid], cid)
+            raw = {x['id']: x for x in menus[cid].get('items', [])}
+            folded = {old for x in raw.values() for old, _ in (x.get('aka') or [])}
             for iid, it in items.items():
                 b = before.get(iid)
+                x = raw.get(iid) or {}
+                if b is not None and x.get('aka') and len(b['c']) == 1 and len(it['c']) > 1:
+                    # sizes that used to be separate rows were merged into this dish: compare its own size only
+                    if b['c'][0] != it['c'][x.get('d', 0)]:
+                        log.append({'d': today, 'chain': co, 'kind': 'carbs', 'n': it['n'], 'u': it['u'], 'before': b['c'], 'after': [it['c'][x.get('d', 0)]], 's': [it['s'][x.get('d', 0)]]})
+                    continue
                 if b is None: log.append({'d': today, 'chain': co, 'kind': 'added', 'n': it['n'], 'u': it['u'], 'after': it['c'], 's': it['s']})
                 elif b['c'] != it['c']: log.append({'d': today, 'chain': co, 'kind': 'carbs', 'n': it['n'], 'u': it['u'], 'before': b['c'], 'after': it['c'], 's': it['s']})
             for iid, b in before.items():
-                if iid not in items: log.append({'d': today, 'chain': co, 'kind': 'removed', 'n': b['n'], 'before': b['c'], 's': b['s']})
+                if iid not in items and iid not in folded: log.append({'d': today, 'chain': co, 'kind': 'removed', 'n': b['n'], 'before': b['c'], 's': b['s']})
     cutoff = (datetime.now(timezone.utc).date() - timedelta(weeks=12)).isoformat()
     log = [c for c in log if c['d'] >= cutoff]
     return now, log
@@ -508,6 +516,18 @@ def build(rows):
         all_items += [(co, cs, x) for x in P['items']]
     rounds = roundups(all_items, urls)
     now, log = update_changes(menus, prepared)
+    last_urls = load_state('last.json', {}) or {}
+    moved = load_state('moved.json', {})
+    for cid, C in menus.items():
+        for x in C.get('items', []):
+            nu = (now.get(cid, {}).get(x['id']) or {}).get('u')
+            for old, _ in (x.get('aka') or []):
+                ou = (last_urls.get(cid, {}).get(old) or {}).get('u')
+                if ou and nu and ou != nu: moved[ou] = nu
+    live = {it['u'] for items in now.values() for it in items.values()}
+    for ou, nu in moved.items():
+        if ou not in live and ou not in redirects: redirects[ou] = nu
+    (STATE / 'moved.json').write_text(json.dumps(moved, indent=0, sort_keys=True))
     changes_page(log, urls)
     total = len(all_items)
     hub(chains, rounds, total, urls)
