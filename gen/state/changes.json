@@ -2515,5 +2515,1694 @@
 "20 Oz",
 "2 Liter"
 ]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "TD Bone-In Wings",
+"u": "/chilis/td-bone-in-wings/",
+"before": [
+3,
+30,
+26
+],
+"after": [
+3,
+30,
+26,
+6
+],
+"s": [
+"Buffalo",
+"Honey-Chipotle",
+"House BBQ",
+"Nashville"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "TD Boneless Wings",
+"u": "/chilis/td-boneless-wings/",
+"before": [
+27,
+62,
+54
+],
+"after": [
+27,
+62,
+54,
+33
+],
+"s": [
+"Buffalo",
+"Honey-Chipotle",
+"House BBQ",
+"Nashville"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Chicken Parmesan Big Crispy Chicken Sandwich",
+"u": "/chilis/chicken-parmesan-big-crispy-chicken-sandwich/",
+"after": [
+80
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Crispy Chicken Crispers, 3 Count, 3 for Me",
+"u": "/chilis/crispy-chicken-crispers-3-count-3-for-me/",
+"after": [
+28
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Crispy Chicken Crispers",
+"u": "/chilis/crispy-chicken-crispers/",
+"after": [
+38,
+47,
+57
+],
+"s": [
+"4 Count",
+"5 Count",
+"6 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Honey-Chipotle Chicken Crispers, 3 Count, 3 for Me",
+"u": "/chilis/honey-chipotle-chicken-crispers-3-count-3-for-me/",
+"after": [
+77
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Honey-Chipotle Chicken Crispers",
+"u": "/chilis/honey-chipotle-chicken-crispers/",
+"after": [
+103,
+129,
+154
+],
+"s": [
+"4 Count",
+"5 Count",
+"6 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Nashville Hot Chicken Crispers, 3 Count, 3 for Me",
+"u": "/chilis/nashville-hot-chicken-crispers-3-count-3-for-me/",
+"after": [
+38
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Nashville Hot Chicken Crispers",
+"u": "/chilis/nashville-hot-chicken-crispers/",
+"after": [
+51,
+63,
+76
+],
+"s": [
+"4 Count",
+"5 Count",
+"6 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Bacon Ranch Chicken Quesadilla, Smokehouse Combo",
+"u": "/chilis/bacon-ranch-chicken-quesadilla-smokehouse-combo/",
+"after": [
+32
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Brisket Quesadilla, Smokehouse Combo",
+"u": "/chilis/brisket-quesadilla-smokehouse-combo/",
+"after": [
+40
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Crispy Chicken Crispers without Sauce, Smokehouse Combo",
+"u": "/chilis/crispy-chicken-crispers-without-sauce-smokehouse-combo/",
+"after": [
+28
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Full Rack of Ribs with House BBQ",
+"u": "/chilis/full-rack-of-ribs-with-house-bbq/",
+"after": [
+81
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Half Rack of Ribs with House BBQ",
+"u": "/chilis/half-rack-of-ribs-with-house-bbq/",
+"after": [
+54
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Half Rack of Ribs with House BBQ, Smokehouse Combo",
+"u": "/chilis/half-rack-of-ribs-with-house-bbq-smokehouse-combo/",
+"after": [
+54
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Honey-Chipotle Chicken Crispers with Ranch, Smokehouse Combo",
+"u": "/chilis/honey-chipotle-chicken-crispers-with-ranch-smokehouse-combo/",
+"after": [
+79
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Jalape\u00f1o-Cheddar Smoked Sausage, Smokehouse Combo",
+"u": "/chilis/jalapeno-cheddar-smoked-sausage-smokehouse-combo/",
+"after": [
+4
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Nashville Hot Chicken Crispers with Ranch, Smokehouse Combo",
+"u": "/chilis/nashville-hot-chicken-crispers-with-ranch-smokehouse-combo/",
+"after": [
+40
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Classic Ribeye Steak",
+"u": "/chilis/classic-ribeye-steak/",
+"after": [
+0
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Classic Sirloin Steak",
+"u": "/chilis/classic-sirloin-steak/",
+"after": [
+1,
+2
+],
+"s": [
+"6 oz",
+"10 oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Guiltless 6 oz Sirloin Steak",
+"u": "/chilis/guiltless-6-oz-sirloin-steak/",
+"after": [
+9
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Guiltless 10 oz Sirloin Steak",
+"u": "/chilis/guiltless-10-oz-sirloin-steak/",
+"after": [
+10
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Surf & Turf, Ribeye Steak and Shrimp",
+"u": "/chilis/surf-and-turf-ribeye-steak-and-shrimp/",
+"after": [
+1
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Surf & Turf, Sirloin Steak, 10 oz, and Shrimp",
+"u": "/chilis/surf-and-turf-sirloin-steak-10-oz-and-shrimp/",
+"after": [
+3
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Cajun Pasta with Jalape\u00f1o-Cheddar Smoked Sausage",
+"u": "/chilis/cajun-pasta-with-jalapeno-cheddar-smoked-sausage/",
+"after": [
+112
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Sausage & Chicken Cajun Pasta",
+"u": "/chilis/sausage-and-chicken-cajun-pasta/",
+"after": [
+113
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Shrimp & Chicken Cajun Pasta",
+"u": "/chilis/shrimp-and-chicken-cajun-pasta/",
+"after": [
+110
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Brisket Quesadilla",
+"u": "/chilis/brisket-quesadilla/",
+"before": [
+40
+],
+"after": [
+86
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Chicken Bacon Ranch Quesadilla",
+"u": "/chilis/chicken-bacon-ranch-quesadilla/",
+"after": [
+71
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Chicken Enchilada Soup",
+"u": "/chilis/chicken-enchilada-soup/",
+"after": [
+11,
+23
+],
+"s": [
+"Cup",
+"Bowl"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Loaded Baked Potato Soup",
+"u": "/chilis/loaded-baked-potato-soup/",
+"after": [
+12,
+25
+],
+"s": [
+"Cup",
+"Bowl"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Quesadilla Explosion Salad with Chicken Crispers",
+"u": "/chilis/quesadilla-explosion-salad-with-chicken-crispers/",
+"after": [
+82
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Santa Fe Chicken Salad with Chicken Crispers",
+"u": "/chilis/santa-fe-chicken-salad-with-chicken-crispers/",
+"after": [
+42
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Fries",
+"u": "/chilis/fries/",
+"after": [
+60
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Roasted Asparagus",
+"u": "/chilis/roasted-asparagus/",
+"after": [
+5
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Jalape\u00f1o-Cheddar Smoked Sausage (Add-On)",
+"u": "/chilis/jalapeno-cheddar-smoked-sausage-add-on/",
+"after": [
+4
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Applesauce, Kids Side",
+"u": "/chilis/applesauce-kids-side/",
+"after": [
+24
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Blue Bell Homemade Vanilla Ice Cream",
+"u": "/chilis/blue-bell-homemade-vanilla-ice-cream/",
+"after": [
+20
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Burger Bites",
+"u": "/chilis/burger-bites/",
+"after": [
+36
+],
+"s": [
+"Kids"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Corn Kernels, Kids Side",
+"u": "/chilis/corn-kernels-kids-side/",
+"after": [
+22
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Crispy Chicken Crispers (Kids Menu)",
+"u": "/chilis/crispy-chicken-crispers-kids-menu/",
+"after": [
+21
+],
+"s": [
+"Kids"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Fries, Kids Side",
+"u": "/chilis/fries-kids-side/",
+"after": [
+30
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Mashed Potatoes, Kids Side",
+"u": "/chilis/mashed-potatoes-kids-side/",
+"after": [
+12
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Salad with Ranch, Kids Side",
+"u": "/chilis/salad-with-ranch-kids-side/",
+"after": [
+9
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Steamed Broccoli, Kids Side",
+"u": "/chilis/steamed-broccoli-kids-side/",
+"after": [
+8
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Arctic Drift Marg Frozen",
+"u": "/chilis/arctic-drift-marg-frozen/",
+"after": [
+62
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Blue Moon",
+"u": "/chilis/blue-moon/",
+"before": [
+12,
+19,
+26
+],
+"after": [
+19,
+26
+],
+"s": [
+"16 fl oz",
+"22 fl oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Bud Light",
+"u": "/chilis/bud-light/",
+"before": [
+5,
+7,
+9,
+12
+],
+"after": [
+7,
+9,
+12
+],
+"s": [
+"12 fl oz",
+"16 fl oz",
+"22 fl oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Coors Light",
+"u": "/chilis/coors-light/",
+"before": [
+4,
+5,
+7,
+9
+],
+"after": [
+5,
+7,
+9
+],
+"s": [
+"12 fl oz",
+"16 fl oz",
+"22 fl oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Flamingo Freeze Marg Frozen",
+"u": "/chilis/flamingo-freeze-marg-frozen/",
+"after": [
+64
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Michelob Ultra",
+"u": "/chilis/michelob-ultra/",
+"before": [
+2,
+3,
+3,
+5
+],
+"after": [
+3,
+3,
+5
+],
+"s": [
+"12 fl oz",
+"16 fl oz",
+"22 fl oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Miller Lite",
+"u": "/chilis/miller-lite/",
+"before": [
+3,
+3,
+4,
+6
+],
+"after": [
+3,
+4,
+6
+],
+"s": [
+"12 fl oz",
+"16 fl oz",
+"22 fl oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Modelo Especial",
+"u": "/chilis/modelo-especial/",
+"before": [
+11,
+18,
+25
+],
+"after": [
+18,
+25
+],
+"s": [
+"16 fl oz",
+"22 fl oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Spice-A-Rita Marg",
+"u": "/chilis/spice-a-rita-marg/",
+"after": [
+34
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Tequila Classic Marg",
+"u": "/chilis/tequila-classic-marg/",
+"after": [
+35
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Blackberry Lemonade, Regular Cup",
+"u": "/chilis/blackberry-lemonade-regular-cup/",
+"after": [
+49
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Blackberry Lemonade, To-Go Cup",
+"u": "/chilis/blackberry-lemonade-to-go-cup/",
+"after": [
+73
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Iced Tea",
+"u": "/chilis/iced-tea/",
+"before": [
+19,
+19,
+19,
+19,
+20,
+20,
+1,
+1
+],
+"after": [
+19,
+19,
+19,
+19,
+20,
+20,
+1,
+1,
+19,
+20
+],
+"s": [
+"Blackberry, Regular Cup",
+"Blackberry, To-Go Cup",
+"Dragon Fruit, Regular Cup",
+"Dragon Fruit, To-Go Cup",
+"Mango, Regular Cup",
+"Mango, To-Go Cup",
+"Unsweetened, Regular Cup",
+"Unsweetened, To-Go Cup",
+"Watermelon, Regular Cup",
+"Watermelon, To-Go Cup"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Shirley Temple, Regular Cup",
+"u": "/chilis/shirley-temple-regular-cup/",
+"after": [
+49
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Shirley Temple, To-Go Cup",
+"u": "/chilis/shirley-temple-to-go-cup/",
+"after": [
+73
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Watermelon Lemonade, Regular Cup",
+"u": "/chilis/watermelon-lemonade-regular-cup/",
+"after": [
+49
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Watermelon Lemonade, To-Go Cup",
+"u": "/chilis/watermelon-lemonade-to-go-cup/",
+"after": [
+73
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Crispy Style Chicken Crispers",
+"u": "/chilis/crispy-style-chicken-crispers/",
+"after": [
+114
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Honey-Chipotle Chicken Crispers (Party Platters)",
+"u": "/chilis/honey-chipotle-chicken-crispers-party-platters/",
+"after": [
+309
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "House Salad without Dressing",
+"u": "/chilis/house-salad-without-dressing/",
+"before": [
+98
+],
+"after": [
+94
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "Nashville Hot Chicken Crispers (Party Platters)",
+"u": "/chilis/nashville-hot-chicken-crispers-party-platters/",
+"after": [
+152
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "carbs",
+"n": "Quesadilla Explosion Salad",
+"u": "/chilis/quesadilla-explosion-salad/",
+"before": [
+266
+],
+"after": [
+265
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "TD Crispy Style Chicken Crispers",
+"u": "/chilis/td-crispy-style-chicken-crispers/",
+"after": [
+114
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "TD Honey-Chipotle Chicken Crispers (Party Platters)",
+"u": "/chilis/td-honey-chipotle-chicken-crispers-party-platters/",
+"after": [
+314
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "added",
+"n": "TD Nashville Hot Chicken Crispers (Party Platters)",
+"u": "/chilis/td-nashville-hot-chicken-crispers-party-platters/",
+"after": [
+157
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Fajita Veggie",
+"before": [
+45
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Grilled Chicken Sandwich",
+"before": [
+54
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Jalapeno-Cheddar Smoked Sausage",
+"before": [
+4
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispy Crispers",
+"before": [
+38,
+47,
+57
+],
+"s": [
+"4 Count",
+"5 Count",
+"6 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Honey Chipotle Crispy Crispers",
+"before": [
+103,
+129,
+154
+],
+"s": [
+"4 Count",
+"5 Count",
+"6 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Nashville Hot Crispy Crispers",
+"before": [
+51,
+63,
+76
+],
+"s": [
+"4 Count",
+"5 Count",
+"6 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Bacon Ranch Chicken Quesadilla",
+"before": [
+32
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispers Crispy without Sauce",
+"before": [
+28
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispers Honey Chipotle with Ranch",
+"before": [
+79
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispers Nashville Hot with Ranch",
+"before": [
+40
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "House BBQ (BBQ Classics)",
+"before": [
+81,
+54
+],
+"s": [
+"Full Rack",
+"Half Rack"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Monterey Chicken",
+"before": [
+55
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Ribs House BBQ",
+"before": [
+54
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Classic Ribeye",
+"before": [
+0
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Classic Sirloin",
+"before": [
+1,
+2
+],
+"s": [
+"6 oz",
+"10 oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Surf & Turf Ribeye",
+"before": [
+1
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Surf & Turf Sirloin",
+"before": [
+3
+],
+"s": [
+"10 oz"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Smoked Cajun Pasta",
+"before": [
+113
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Ultimate Cajun Pasta",
+"before": [
+110
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Veggie Pasta",
+"before": [
+107
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Guiltless 6 oz Sirloin",
+"before": [
+9
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Guiltless 10 oz Sirloin",
+"before": [
+10
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Guiltless Grill Chicken Platter",
+"before": [
+37
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Quesadillas",
+"before": [
+86,
+71,
+79
+],
+"s": [
+"Brisket",
+"Chicken Bacon Ranch",
+"Veggie"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispy Crispers, 3 Count, with Choice of Sauce",
+"before": [
+89
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispy Crispers, 3 Count, with Honey Chipotle Sauce",
+"before": [
+140
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispy Crispers, 3 Count, with Nashville Sauce",
+"before": [
+100
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Chicken Enchilada",
+"before": [
+11,
+23
+],
+"s": [
+"Cup",
+"Bowl"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "House Large Salad without Dressing",
+"before": [
+25
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Loaded Baked Potato",
+"before": [
+12,
+25
+],
+"s": [
+"Cup",
+"Bowl"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Quesadilla Explosion Salad with Crispers",
+"before": [
+82
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Santa Fe Chicken Salad with Crispers",
+"before": [
+42
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Arctic Drift",
+"before": [
+62
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Flamingo Freeze",
+"before": [
+64
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Spice-A-Rita",
+"before": [
+33
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Tequila Classic Rocks Marg",
+"before": [
+35
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Asparagus",
+"before": [
+5
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Homestyle Fries",
+"before": [
+60
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Blue Bell Vanilla Ice Cream",
+"before": [
+20
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispy Crispers (Kids Menu)",
+"before": [
+21
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Side Applesauce",
+"before": [
+24
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Side Corn Kernels",
+"before": [
+22
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Side Homestyle Fries",
+"before": [
+30
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Side Mashed Potatoes",
+"before": [
+12
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Side Salad with Ranch",
+"before": [
+8
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Side Steamed Broccoli",
+"before": [
+8
+],
+"s": [
+""
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Crispy Style Crispers",
+"before": [
+114
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Honey-Chipotle Crispers",
+"before": [
+309
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "Nashville Hot Crispers",
+"before": [
+152
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "TD Crispy Style Crispers",
+"before": [
+114
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "TD Honey-Chipotle Crispers",
+"before": [
+314
+],
+"s": [
+"12 Count"
+]
+},
+{
+"d": "2027-01-02",
+"chain": "Chili's",
+"kind": "removed",
+"n": "TD Nashville Hot Crispers",
+"before": [
+157
+],
+"s": [
+"12 Count"
+]
 }
 ]
