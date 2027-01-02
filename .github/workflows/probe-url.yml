@@ -21,7 +21,7 @@ jobs:
           echo "== size"; wc -c page.txt
           echo "== script srcs"; grep -o '<script[^>]*src="[^"]*"' page.txt | head -20
           echo "== json-ish urls"; grep -o 'https\?://[a-zA-Z0-9./_-]*\(api\|menu\|service\|nutrition\)[a-zA-Z0-9./_?=&-]*' page.txt | sort -u | head -30
-          if head -c 5 page.txt | grep -q "%PDF"; then mv page.txt page.pdf; pdftotext -layout page.pdf page.txt; echo "== pdf pages: $(pdfinfo page.pdf | grep Pages)"; fi
+          if head -c 5 page.txt | grep -q "%PDF"; then mv page.txt page.pdf; pdftotext -layout page.pdf page.txt; echo "== pdf pages: $(pdfinfo page.pdf | grep Pages)"; echo "== pdf lines"; grep -iE "$WORD" page.txt | head -300; fi
           echo "== context"; python3 gen/probe_ctx.py
           echo "== head"; head -c 1500 page.txt
       - uses: actions/upload-artifact@v4
