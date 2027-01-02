@@ -16,7 +16,7 @@ jobs:
 
       - env: { URL: '${{ github.event.inputs.url }}', WORD: '${{ github.event.inputs.word }}', SCRIPTS: '${{ github.event.inputs.scripts }}' }
         run: |
-          curl -sL -A "CarbCrowdBot/1.0 (+https://carbcrowd.com)" -D headers.txt "$URL" -o page.txt || true
+          curl -sL --compressed -A "CarbCrowdBot/1.0 (+https://carbcrowd.com)" -D headers.txt "$URL" -o page.txt || true
           echo "== status/headers"; head -15 headers.txt
           echo "== size"; wc -c page.txt
           echo "== script srcs"; grep -o '<script[^>]*src="[^"]*"' page.txt | head -20
